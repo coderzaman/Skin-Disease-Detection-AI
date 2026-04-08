@@ -1,0 +1,20 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: skin_disease_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app # Useful for live-reloading during development
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: skin_disease_frontend
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend # Ensures backend starts before frontend
