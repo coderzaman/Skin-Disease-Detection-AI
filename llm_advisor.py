@@ -3,7 +3,7 @@ import json
 import re
 
 # IMPORTANT: For production or GitHub, move this key to an environment variable (.env)
-API_KEY = "AIzaSyCCEYcz6vDXpXmebctYhusWoWMXRPEobag"
+API_KEY = "YOUR_API_KEY"
 
 def get_skin_advice(disease_name):
     """
